@@ -1,0 +1,14 @@
+torch
+transformers
+networkx
+streamlit
+pandas
+numpy
+plotly
+altair
+scikit-learn
+requests
+pyvis
+python-dotenv
+beautifulsoup4
+sentencepiece
